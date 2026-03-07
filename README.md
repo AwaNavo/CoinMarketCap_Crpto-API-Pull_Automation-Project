@@ -1,7 +1,8 @@
 # CoinMarketCap - Crptocurrency API Pull - Automation Project
 
 
-![coinmarketcap logo](https://github.com/user-attachments/assets/e58f2d7f-59e0-4d52-be35-cea514d6294f)
+
+<img width="328" height="167" alt="coin-market-cap-api" src="https://github.com/user-attachments/assets/7109fbc6-cee8-403c-8eab-6b5e1d105f57" />
 
 
 
